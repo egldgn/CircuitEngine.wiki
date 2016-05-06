@@ -8,4 +8,4 @@ Welcome to the CircuitEngine wiki!
 
 ![CE Bread Board Diagram](http://www.codeproject.com/KB/openGL/CircuitEngine/17_Diagram_BreadBoard.jpg)
 
-[Project Documents](http://www.codeproject.com/Articles/24577/Circuit-Engine)
+[Other Project Documents >>](http://www.codeproject.com/Articles/24577/Circuit-Engine)

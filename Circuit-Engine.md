@@ -16,4 +16,4 @@ Welcome to the CircuitEngine wiki!
 ![CE Key Map](http://www.codeproject.com/KB/openGL/CircuitEngine/18_KeyMap.jpg)
 
 
-[Other Project Documents >>](http://www.codeproject.com/Articles/24577/Circuit-Engine)
+[Web Page >>](https://sites.google.com/view/circuitengine)

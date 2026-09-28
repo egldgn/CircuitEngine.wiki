@@ -1,7 +1,7 @@
 Welcome to the CircuitEngine wiki!
 
 ### CE Cover
-![CE Cover](https://drive.google.com/file/d/0B4ag6VWtIFqBcnU5N0tXdHJMakE/view?usp=drive_link&resourcekey=0-4Mf4fI2I4MFrY3ct7S3qtQ)
+<img width="400" height="391" alt="00_CdCover1" src="https://github.com/user-attachments/assets/ae4c1fa0-54db-4f1a-9293-d2b73606d54e" />
 
 ### CE Holistic Overview
 <img width="551" height="270" alt="08_CircuitEngineDiagram" src="https://github.com/user-attachments/assets/8f46a5fa-edc3-43c9-a7dd-2db6f89395cf" />

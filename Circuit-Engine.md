@@ -1,7 +1,9 @@
 Welcome to the CircuitEngine wiki!
 
-### CE Cover
-<img width="400" height="391" alt="00_CdCover1" src="https://github.com/user-attachments/assets/ae4c1fa0-54db-4f1a-9293-d2b73606d54e" />
+<img width="400" height="391" alt="00_CdCover1" src="https://github.com/user-attachments/assets/ae4c1fa0-54db-4f1a-9293-d2b73606d54e" style="style="float: left; margin-right: 15px;" />
+
+In the linked webpage basic explanations can be found: There place the basic explanations of the logical circuits which gives a fundamental description of logical gates, Boolean algebra, combinational circuits, and asynchronous/synchronous sequential circuits. The internal working principle of the Circuit Engine, its classes and data structures, the CESL and the CEC ﴾Circuit Engine Circuit ‐ a file structure designed for this project﴿ file structure are explained in detail. And a sample of a Circuit Engine implementation supported by figures. Welcome to the Circuit Engine : a lifecycle through pointers.
+
 
 ### CE Holistic Overview
 <img width="551" height="270" alt="08_CircuitEngineDiagram" src="https://github.com/user-attachments/assets/8f46a5fa-edc3-43c9-a7dd-2db6f89395cf" />

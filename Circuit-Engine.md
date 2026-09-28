@@ -1,7 +1,7 @@
 Welcome to the CircuitEngine wiki!
 
 ### CE Cover
-![CE Cover](https://lh3.googleusercontent.com/sitesv/APaQ0SSs_xYPWZbMcqVKQ3O4eRLLXgMFu1cq0ChzaKyMNdHawI1XvpxGGg0fLoMoybaiIHxSKl3a5O_8edLRgN7jYTcUgpsDBtwrRb6DGqREJggQcYYE_lgL98nNzs3fqT1Uz0nfJ4JkzDY5a4st0W1r86VRzb6iAVZIqu-ZBefQXd5rrCM9oMC05v9dyvVmcC8Q_tEI92nS9BX9C5g=w1280)
+![CE Cover](https://drive.google.com/file/d/0B4ag6VWtIFqBcnU5N0tXdHJMakE/view?usp=drive_link&resourcekey=0-4Mf4fI2I4MFrY3ct7S3qtQ)
 
 ### CE Holistic Overview
 ![CE Holistic Overview](http://www.codeproject.com/KB/openGL/CircuitEngine/08_CircuitEngineDiagram.jpg)

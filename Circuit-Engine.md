@@ -23,3 +23,8 @@ Welcome to the CircuitEngine wiki!
 
 
 
+<img width="400" height="402" alt="31_Shot_FULLADDER2" src="https://github.com/user-attachments/assets/2c577b1e-e291-490f-9047-6a71c2dd072a" />
+<img width="400" height="300" alt="25_ExpView2" src="https://github.com/user-attachments/assets/57460e1a-bca6-4fc0-9b12-bfa49d26138a" />
+<img width="400" height="402" alt="27_Shot_Async2" src="https://github.com/user-attachments/assets/2a962553-339c-449c-ad1b-a3cea7f6ac3a" />
+<img width="400" height="402" alt="28_Shot_DUAL4INPUTMUX" src="https://github.com/user-attachments/assets/dc325da1-0aa9-47bb-8d4b-366b3abf97e5" />
+<img width="400" height="402" alt="30_Shot_FULLADDER" src="https://github.com/user-attachments/assets/4acc3678-9246-4104-bdb7-ef9915d5d081" />
